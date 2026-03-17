@@ -4,8 +4,8 @@
  * https://github.com/adampatterson/Axe
  *****************************************/
 
-use Axe\Exception\MissingTemplateException;
 use Carbon\Carbon;
+use Axe\Helpers\Exception\MissingTemplateException;
 use Illuminate\Support\Arr;
 
 if (! function_exists('__t')) {
